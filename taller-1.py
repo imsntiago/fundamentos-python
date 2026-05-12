@@ -87,7 +87,7 @@ número ingresado esté en el rango correcto y calcule el día de la semana
 correspondiente.
  """
 
-numero = int(input("Ingrese un número del 1 al 7"))
+numero = int(input("Ingrese un número del 1 al 7: "))
 
 numero = numero % 7
 

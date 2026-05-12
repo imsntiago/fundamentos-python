@@ -1,6 +1,20 @@
-minutos = int(input("Ingrese minutos a convertir: "))
+numero = int(input("Ingrese un número del 1 al 7: "))
 
-horas = minutos // 60
-minutos_restantes = minutos% 60
+numero = numero % 7
 
-print(f"{minutos} = a {horas} horas y { minutos_restantes}")
+if numero == 1:
+    print("Lunes")
+elif numero == 2:
+    print("Martes")
+elif numero == 3:
+    print("Miercoles")
+elif numero == 4:
+    print("Jueves")
+elif numero == 5:
+    print("Viernes")
+elif numero == 6:
+    print("Sabado")
+elif numero == 7:
+    print("Domingo")
+else:
+    print("El número no corresponde a ningún día de la semana")
